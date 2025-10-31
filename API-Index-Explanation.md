@@ -8,9 +8,9 @@ Lines 173-175 are just setup for getting the database connected. The row_factory
 
 Line 176 will probably be deleted eventually.
 
-Line 177 just gets one result from the query. I already know there will only be one result but still.
+Line 177 just gets one result from the query. I already know there will only be one result but still. The stuff replacing question marks needs to be a tuple, this is why it is formatted the way it is.
 
-Line 178 gets all the animals for the shelter with the ID as a list. 
+Line 178 gets all the animals for the shelter with the ID as a list. The stuff replacing question marks needs to be a tuple, this is why it is formatted the way it is.
 
 PLEASE IN ALL QUERIES SPECIFY WHAT COLUMNS YOU WANT. PLEASE MINIMIZE ALL * USAGE.
 
