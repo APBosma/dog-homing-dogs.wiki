@@ -1,13 +1,18 @@
 # Database Tables
 
 AI = Auto Increments 
+
 NN = Not Null
+
 PK = Primary Key
+
 FK = Foreign Key
+
 
 ## Account
 
 Primary Key: account_id
+
 Foreign Keys: none
 
 Columns:
@@ -33,6 +38,7 @@ Columns:
 ## Shelter
 
 Primary Key: shelter_id
+
 Foreign Keys: account_id (referenced from Account table)
 
 Columns:
@@ -75,6 +81,7 @@ Columns:
 ## Animal
 
 Primary Key: animal_id
+
 Foreign Keys: shelter_id (referenced from Shelter table)
 
 Columns:
