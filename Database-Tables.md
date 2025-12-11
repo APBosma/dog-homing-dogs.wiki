@@ -138,7 +138,7 @@ Columns:
 
 ## Login
 
-Description: Holds the login information for users, more info on use in Login/Signup wiki page
+Description: Holds the login information for users, more info on use in [Login/Signup](https://github.com/APBosma/dog-homing-dogs/wiki/API-Login-Register-Explanation)
 
 Primary Key: id
 
