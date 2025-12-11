@@ -11,6 +11,8 @@ FK = Foreign Key
 
 ## Account
 
+Description: Has all account information except login
+
 Primary Key: account_id
 
 Foreign Keys: none
@@ -36,6 +38,8 @@ Columns:
     * The last time the account was modified (Password changed, etc.)
 
 ## Shelter
+
+Description: Has all information for the shelter
 
 Primary Key: shelter_id
 
@@ -80,6 +84,8 @@ Columns:
 
 ## Animal
 
+Description: Has all animals in the database with their information and shelter
+
 Primary Key: animal_id
 
 Foreign Keys: shelter_id (referenced from Shelter table)
@@ -115,3 +121,17 @@ Columns:
     * If vaccines are complete
 * spayed_neutered (bool, NN)
     * If the animal is spayed/neutered
+
+## ShelterOwner
+
+Description: This table just connects the shelter owner's account to the shelter
+
+Primary Key: shelter_id, account_id
+
+Foreign Keys: shelter_id (referenced from Shelter table), account_id (referenced from Account table)
+
+Columns:
+* shelter_id (int)
+    * Shelter the owner owns
+* account_id (int)
+    * Account of the shelter owner
