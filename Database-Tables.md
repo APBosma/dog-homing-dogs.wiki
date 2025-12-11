@@ -1,4 +1,4 @@
-# Database Tables
+# Mini Dictionary
 
 AI = Auto Increments 
 
@@ -135,3 +135,24 @@ Columns:
     * Shelter the owner owns
 * account_id (int)
     * Account of the shelter owner
+
+## Login
+
+Description: Holds the login information for users, more info on use in Login/Signup wiki page
+
+Primary Key: id
+
+Foreign Keys: shelter_id (referenced from Shelter table)
+
+Columns:
+* id (int, PK, AI)
+    * ID of the account
+* username (text, unique, NN)
+    * Username for the account
+* password (text, NN)
+    * Password for the account
+    * Stored hashed
+* shelter_id (int)
+    * ID of the shelter the account is associated with
+* type (text, NN)
+    * Account type
